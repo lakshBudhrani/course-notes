@@ -141,7 +141,7 @@ Create a light bulb that changes color when a key is pressed.
 
 Add the screenshots showing the bulb before and after it is turned on.
 
-![Light bulb off and on](images/light_bulb.png)
+![Light bulb off and on](/images/light_bulb.png)
 
 ### Requirements
 
@@ -162,7 +162,7 @@ Create a magic wand with a star at its tip.
 
 Add the screenshots showing the star before and after the magic is activated.
 
-![Magic wand inactive and active](images/magic_wand.png)
+![Magic wand inactive and active](/images/magic_wand.png)
 
 ### Requirements
 
@@ -184,7 +184,7 @@ Create a rocket that produces flames when activated.
 
 Add the screenshots showing the rocket before and after it is activated.
 
-![Rocket before and after launch](images/rocket.png)
+![Rocket before and after launch](/images/rocket.png)
 
 ### Requirements
 

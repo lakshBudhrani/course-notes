@@ -65,7 +65,7 @@ run_sketch(draw, bgcolor="lightblue")
 
 Create an interactive thermometer that displays different temperature levels.
 
-![Thermometer showing different temperature levels](images/thermometer.png)
+![Thermometer showing different temperature levels](/images/thermometer.png)
 
 **Instructions:**
 
@@ -81,7 +81,7 @@ Create an interactive thermometer that displays different temperature levels.
 
 Create an interactive mood indicator that displays three different facial expressions.
 
-![Mood indicator showing happy, neutral, and sad faces](images/mood_indicator.png)
+![Mood indicator showing happy, neutral, and sad faces](/images/mood_indicator.png)
 
 **Instructions:**
 

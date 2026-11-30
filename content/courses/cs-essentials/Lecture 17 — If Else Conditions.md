@@ -120,7 +120,7 @@ Create a smiley face that can change its expression.
 
 Add the screenshots showing the happy and sad expressions.
 
-![Happy and sad face](images/happy_sad_face.png)
+![Happy and sad face](/images/happy_sad_face.png)
 
 ### Requirements
 
@@ -141,7 +141,7 @@ Create a flower that can bloom and close.
 
 Add the screenshots showing the closed and open flower.
 
-![Closed and open flower](images/flower.png)
+![Closed and open flower](/images/flower.png)
 
 ### Requirements
 
@@ -163,7 +163,7 @@ Create a candle that can be turned on and off.
 
 Add the screenshots showing the unlit and lit candle.
 
-![Unlit and lit candle](images/candle.png)
+![Unlit and lit candle](/images/candle.png)
 
 ### Requirements
 

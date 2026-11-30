@@ -121,7 +121,7 @@ run_sketch(draw, bgcolor="lightblue")
 
 Create an interactive traffic light using `if...elif...else`.
 
-![Traffic light](images/traffic_light.png)
+![Traffic light](/images/traffic_light.png)
 
 **Instructions:**
 
@@ -137,7 +137,7 @@ Create an interactive traffic light using `if...elif...else`.
 
 Create an interactive battery indicator that displays different battery levels.
 
-![Battery indicator](images/battery_indicator.png)
+![Battery indicator](/images/battery_indicator.png)
 
 **Instructions:**
 
