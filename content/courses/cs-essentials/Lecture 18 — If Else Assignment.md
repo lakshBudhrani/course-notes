@@ -54,7 +54,7 @@ run_sketch(draw, bgcolor="lightblue")
 
 Create a door that can open and close when you press a key.
 
-![Door closed and open](images/door.png)
+![Door closed and open](/images/door.png)
 
 **Instructions:**
 
@@ -69,7 +69,7 @@ Create a door that can open and close when you press a key.
 
 Create a book that can open and close when you press a key.
 
-![Book closed and open](images/book.png)
+![Book closed and open](/images/book.png)
 
 **Instructions:**
 
