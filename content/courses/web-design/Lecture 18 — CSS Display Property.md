@@ -162,23 +162,25 @@ div {
 
 ---
 
-## Guided Activity — Explore Our Academic Departments!
+## Guided Activity — JP2 School Athletics!
 
 ### The Story
 
-John Paul II Catholic School wants to showcase three academic departments on its website:
+John Paul II Catholic School wants to showcase its school sports on its website.
 
-- Science & Technology
-- Fine Arts
-- Humanities
+Let's create three cards featuring:
 
-Let's create a webpage that displays these departments as cards!
+- Basketball
+- Soccer
+- Volleyball
 
 ### Your Task
 
 Open your existing `jp2_website.html` file.
 
-Create three separate `<div>` containers, one for each department. Use `display: inline-block` to place them next to each other.
+Create three separate `<div>` containers, one for each sport. Use `display: inline-block` to place them next to each other.
+
+Include a heading and a short description for each sport.
 
 Style your containers using CSS properties learned so far.
 
@@ -186,21 +188,20 @@ Style your containers using CSS properties learned so far.
 
 ---
 
-## Independent Activity — Expand Your Favorite Website!
+## Independent Activity — My Favorite Person: Career Highlights!
 
 Open your existing `favorite_website.html` file.
 
 ### Your Task
 
-Create a section showcasing **three items related to your chosen topic**.
+Create a section showcasing **three important career highlights** of your chosen person.
 
-Examples:
-- Singer → Three popular songs.
-- Actor → Three movies.
-- Sports team → Three famous players.
-- Movie series → Three movies in the series.
+For example:
+- Singer → Debut album, awards, concerts
+- Actor → First movie, major awards, popular movies
+- Athlete → Professional debut, championships, records
 
-Use separate `<div>` containers to organize your three items.
+Use separate `<div>` containers for your three career highlights.
 
 **CSS Requirements:**
 

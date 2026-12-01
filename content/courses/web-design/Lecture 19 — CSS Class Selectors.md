@@ -177,48 +177,44 @@ Even though both elements are `<div>` tags, they have different styles because t
 
 ---
 
-## Guided Activity — JP2 Academic Departments!
+## Guided Activity — Explore JP2 Academic Departments!
 
 ### The Story
 
-Let's improve our JP2 Academic Departments webpage!
+John Paul II Catholic School wants to showcase its academic departments on its website.
 
-We already created three department cards in the previous lecture. Now, we want to give all three cards the same styling and add a separate announcement section.
+Let's create three cards featuring:
+
+- Science & Technology
+- Fine Arts
+- Humanities
 
 ### Your Task
 
-Open your existing `jp2_website.html` file.
+Open `jp2_website.html` and create three cards for these departments.
 
-1. Assign the same class to all three department containers.
-2. Create a class selector to style the three departments.
-3. Add another `<div>` for an important announcement.
-4. Assign it a different class and style it separately.
+Use the same class to style all three cards. Add a separate school announcement with a different class.
 
 ![JP2 Academic Departments Class Example](/images/jp2_departments.png)
 
 ---
 
-## Independent Activity — What Makes Taylor Swift Special?
+## Independent Activity — What Makes Your Favorite Person Special?
 
 Open your existing `favorite_website.html` file.
 
 ### Your Task
 
-Create three cards highlighting the following:
+Create three cards highlighting what makes your chosen person special.
 
-1. **Storytelling** — She turns personal experiences into songs that connect with listeners.
-2. **Creativity** — She explores different musical styles and creates memorable albums.
-3. **Connection with Fans** — Her music brings fans together through concerts and shared experiences.
+For example:
+- Singer → Storytelling, creativity, connection with fans
+- Actor → Acting skills, memorable roles, awards
+- Athlete → Talent, achievements, sportsmanship
 
-Also, add a separate **Fun Fact** section about Taylor Swift.
+Also, add a separate **Fun Fact** section about your chosen person.
 
-**CSS Requirements:**
-
-1. Assign the same class to all three cards.
-2. Use a class selector to style the three cards.
-3. Use `display: inline-block` to place the cards next to each other.
-4. Assign a different class to the Fun Fact section.
-5. Use different styling for the Fun Fact section.
+Use the same class for all three cards and a different class for the Fun Fact section.
 
 ![Taylor Swift Class Selector Example](/images/favorite_css_website_day6.png)
 
